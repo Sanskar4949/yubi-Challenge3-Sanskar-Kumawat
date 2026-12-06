@@ -1,9 +1,8 @@
 # Problem 3 – Adversarial Market-Making Agent
 
 **Candidate Name:** Sanskar Kumawat
-**Institution & Roll Identifier:** VIT Bhopal University | <ROLL NUMBER>
-**GitHub Repository Link:** <REPO URL>
-**Target Commit Hash:** <SHA>
+**Institution & Roll Identifier:** VIT Bhopal University | 23BCE11578<ROLL NUMBER>
+**GitHub Repository Link:** https://github.com/Sanskar4949/yubi-Challenge3-Sanskar-Kumawat<REPO URL>
 
 ## 1. Problem Definition
 Quote continuously, earn the spread from uninformed flow, avoid being the stale quote informed traders pick off (adverse selection), and bound inventory. Toxic flow is one-sided, clustered and precedes price moves; the agent must not over-react to look-alike flow (momentum ignition).
